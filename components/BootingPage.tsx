@@ -23,7 +23,7 @@ const BootingPage: React.FC<BootingPageProps> = ({ onStartBooking }) => {
 
   return (
     <div className="flex flex-col items-center justify-center text-center overflow-hidden py-8">
-      <h2 className="text-xl font-semibold text-zinc-500 tracking-widest mb-2">UBLER</h2>
+      <h2 className="text-xl font-semibold text-zinc-500 tracking-widest mb-2">TripGo</h2>
       <h1 className="text-4xl md:text-5xl font-bold text-black mb-12">
         <span className={getAnimationClass(1)}>Where</span>{' '}
         <span className={getAnimationClass(2)}>are</span>{' '}

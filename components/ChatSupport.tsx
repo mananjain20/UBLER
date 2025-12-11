@@ -38,7 +38,7 @@ const ChatSupport: React.FC<ChatSupportProps> = ({ messages, onSendMessage, onCl
         style={{ height: '70vh' }}
       >
         <header className="flex items-center justify-between p-4 border-b border-zinc-200">
-          <h2 className="text-lg font-bold">UBLER AI Support</h2>
+          <h2 className="text-lg font-bold">TripGo AI Support</h2>
           <button onClick={onClose} className="text-zinc-500 hover:text-black">&times;</button>
         </header>
         

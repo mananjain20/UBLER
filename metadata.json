@@ -1,5 +1,5 @@
 {
-  "name": "UBLER",
+  "name": "TripGo",
   "description": "A sleek, modern cab booking web application with a professional black and white theme. Users can plan a ride, choose from various vehicle types, and simulate the booking process.",
   "requestFramePermissions": [
     "geolocation"

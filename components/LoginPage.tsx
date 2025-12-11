@@ -97,14 +97,14 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     return (
         <div className="flex flex-col items-center justify-center text-center py-8">
             <h1 className="text-2xl font-bold mb-2">Verification successful</h1>
-            <p className="text-zinc-600 text-lg">Welcome to UBLER</p>
+            <p className="text-zinc-600 text-lg">Welcome to TripGo</p>
         </div>
     );
   }
 
   return (
     <div className="w-full flex flex-col items-center">
-      <h1 className={`text-2xl font-bold tracking-widest text-zinc-500 mb-2 ${animationClass('delay-100')}`}>UBLER</h1>
+      <h1 className={`text-2xl font-bold tracking-widest text-zinc-500 mb-2 ${animationClass('delay-100')}`}>TripGo</h1>
       <h2 className={`text-3xl font-bold text-black mb-8 ${animationClass('delay-200')}`}>
         {step === 'login' ? 'Login or Sign Up' : 'Verify Your Account'}
       </h2>
